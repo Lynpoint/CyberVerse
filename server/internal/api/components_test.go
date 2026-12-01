@@ -87,3 +87,9 @@ func TestDisplayComponentNameRuncrate(t *testing.T) {
 		t.Fatalf("expected Runcrate, got %q", got)
 	}
 }
+
+func TestDisplayComponentNameMorse(t *testing.T) {
+	if got := displayComponentName("morse"); got != "Morse" {
+		t.Fatalf("expected Morse, got %q", got)
+	}
+}
