@@ -16,6 +16,7 @@ func TestGetSettingsMasksSecrets(t *testing.T) {
 	const cheaperInferenceKey = "ci-cheaperinference-super-secret-123456"
 	const uberLLMKey = "ull-uberllm-super-secret-123456"
 	const runcrateKey = "rc_runcrate-super-secret-123456"
+	const morseKey = "sk-morse-super-secret-123456"
 	const liveKitSecret = "livekit-secret-value-123456"
 	t.Setenv("DASHSCOPE_API_KEY", dashScopeKey)
 	t.Setenv("OPENAI_API_KEY", openAIKey)
@@ -23,6 +24,7 @@ func TestGetSettingsMasksSecrets(t *testing.T) {
 	t.Setenv("CHEAPER_INFERENCE_API_KEY", cheaperInferenceKey)
 	t.Setenv("UBERLLM_API_KEY", uberLLMKey)
 	t.Setenv("RUNCRATE_API_KEY", runcrateKey)
+	t.Setenv("MORSE_API_KEY", morseKey)
 	t.Setenv("LIVEKIT_API_SECRET", liveKitSecret)
 
 	r := newTestRouter()
@@ -58,6 +60,9 @@ func TestGetSettingsMasksSecrets(t *testing.T) {
 	if strings.Contains(w.Body.String(), runcrateKey) {
 		t.Error("GET /settings leaked RUNCRATE_API_KEY in full")
 	}
+	if strings.Contains(w.Body.String(), morseKey) {
+		t.Error("GET /settings leaked MORSE_API_KEY in full")
+	}
 	if strings.Contains(w.Body.String(), liveKitSecret) {
 		t.Error("GET /settings leaked LIVEKIT_API_SECRET in full")
 	}
@@ -70,6 +75,7 @@ func TestGetSettingsMasksSecrets(t *testing.T) {
 		"cheaperinference_api_key": resp.ModelProviders.CheaperInferenceAPIKey,
 		"uberllm_api_key":          resp.ModelProviders.UberLLMAPIKey,
 		"runcrate_api_key":         resp.ModelProviders.RuncrateAPIKey,
+		"morse_api_key":            resp.ModelProviders.MorseAPIKey,
 		"llm.api_key":              resp.LLM.APIKey,
 		"livekit.api_secret":       resp.LiveKit.APISecret,
 	} {
