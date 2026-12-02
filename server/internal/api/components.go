@@ -236,6 +236,8 @@ func displayComponentName(id string) string {
 		return "MartLLM"
 	case "runcrate":
 		return "Runcrate"
+	case "worldrouter":
+		return "WorldRouter"
 	case "whisper":
 		return "Whisper"
 	case "funasr":

@@ -87,3 +87,9 @@ func TestDisplayComponentNameRuncrate(t *testing.T) {
 		t.Fatalf("expected Runcrate, got %q", got)
 	}
 }
+
+func TestDisplayComponentNameWorldRouter(t *testing.T) {
+	if got := displayComponentName("worldrouter"); got != "WorldRouter" {
+		t.Fatalf("expected WorldRouter, got %q", got)
+	}
+}
