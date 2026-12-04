@@ -181,6 +181,7 @@ export interface ModelProviderSettings {
   cheaperinference_api_key: string
   uberllm_api_key: string
   runcrate_api_key: string
+  requesty_api_key: string
 }
 
 export interface InferenceSettings {
