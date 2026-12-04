@@ -217,7 +217,7 @@ WORLDROUTER_API_KEY=your_worldrouter_api_key
 ```
 
 The built-in `worldrouter` LLM provider uses `https://inference-api.worldrouter.ai/v1` and
-`claude-sonnet-5-5`. Select `worldrouter` as the character's LLM
+`claude-opus-5-5:value-lite`. Select `worldrouter` as the character's LLM
 component; existing defaults remain unchanged.
 
 Doubao Voice: follow the [Volcengine quick start](https://www.volcengine.com/docs/6561/2119699?lang=zh) to get **App ID** / **API Key**, then fill in `DOUBAO_APP_ID` / `DOUBAO_ACCESS_TOKEN`.

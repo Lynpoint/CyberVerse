@@ -216,7 +216,7 @@ WORLDROUTER_API_KEY=your_worldrouter_api_key
 ```
 
 内置的 `worldrouter` LLM provider 使用 `https://inference-api.worldrouter.ai/v1` 和
-`claude-sonnet-5-5`。在角色的 LLM 组件中选择 `worldrouter` 即可，
+`claude-opus-5-5:value-lite`。在角色的 LLM 组件中选择 `worldrouter` 即可，
 现有默认配置保持不变。
 
 豆包语音：按照 [火山引擎快速入门](https://www.volcengine.com/docs/6561/2119699?lang=zh) 获取 **App ID** / **API Key**，并填入 `DOUBAO_APP_ID` / `DOUBAO_ACCESS_TOKEN`。

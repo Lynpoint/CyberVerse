@@ -68,7 +68,7 @@ def test_load_config_basic():
     worldrouter = config["inference"]["llm"]["worldrouter"]
     assert worldrouter["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert worldrouter["base_url"] == "https://inference-api.worldrouter.ai/v1"
-    assert worldrouter["model"] == "claude-sonnet-5-5"
+    assert worldrouter["model"] == "claude-opus-5-5:value-lite"
     assert "ws_url" not in config["inference"]["tts"]["qwen"]
     assert "ws_url" not in config["inference"]["asr"]["qwen"]
 
