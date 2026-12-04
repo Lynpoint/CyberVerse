@@ -65,6 +65,10 @@ def test_load_config_basic():
     assert runcrate["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert runcrate["base_url"] == "https://api.runcrate.ai/v1"
     assert runcrate["model"] == "deepseek-ai/DeepSeek-V4.1-Flash"
+    worldrouter = config["inference"]["llm"]["worldrouter"]
+    assert worldrouter["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert worldrouter["base_url"] == "https://inference-api.worldrouter.ai/v1"
+    assert worldrouter["model"] == "claude-opus-5-5:value-lite"
     assert "ws_url" not in config["inference"]["tts"]["qwen"]
     assert "ws_url" not in config["inference"]["asr"]["qwen"]
 
