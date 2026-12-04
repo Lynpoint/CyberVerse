@@ -210,6 +210,16 @@ The built-in `runcrate` LLM provider uses `https://api.runcrate.ai/v1` and
 `deepseek-ai/DeepSeek-V4.1-Flash`. Select `runcrate` as the character's LLM
 component; existing defaults remain unchanged.
 
+Or Requesty's OpenAI-compatible LLM models:
+
+```env
+REQUESTY_API_KEY=your_requesty_api_key
+```
+
+The built-in `requesty` LLM provider uses `https://router.requesty.ai/v1` and
+`openai/gpt-5.4-mini`. Select `requesty` as the character's LLM
+component; existing defaults remain unchanged.
+
 Doubao Voice: follow the [Volcengine quick start](https://www.volcengine.com/docs/6561/2119699?lang=zh) to get **App ID** / **API Key**, then fill in `DOUBAO_APP_ID` / `DOUBAO_ACCESS_TOKEN`.
 
 After the stack is running, you can change API keys and service endpoints from the web UI at **`/settings`** instead of editing `config/env` only.
