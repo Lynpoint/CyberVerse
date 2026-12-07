@@ -46,6 +46,9 @@ RUNCRATE_API_KEY=your_runcrate_api_key
 # Morse private OpenAI-compatible LLM models, including uncensored ones.
 MORSE_API_KEY=your_morse_api_key
 
+# WorldRouter OpenAI-compatible LLM models (Claude, GPT, Gemini, DeepSeek, GLM and more).
+WORLDROUTER_API_KEY=your_worldrouter_api_key
+
 # Digital human providers
 
 # Baidu Xiling live avatar and offline video synthesis.

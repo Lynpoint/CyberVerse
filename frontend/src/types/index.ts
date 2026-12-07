@@ -182,6 +182,7 @@ export interface ModelProviderSettings {
   uberllm_api_key: string
   runcrate_api_key: string
   morse_api_key: string
+  worldrouter_api_key: string
 }
 
 export interface InferenceSettings {

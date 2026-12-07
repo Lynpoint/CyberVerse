@@ -18,6 +18,7 @@ export const useSettingsStore = defineStore('settings', () => {
       s.model_providers?.uberllm_api_key ||
       s.model_providers?.runcrate_api_key ||
       s.model_providers?.morse_api_key ||
+      s.model_providers?.worldrouter_api_key ||
       s.doubao.api_key ||
       s.doubao.access_token
     )
