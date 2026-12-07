@@ -47,6 +47,7 @@ type ModelProviderSettings struct {
 	CheaperInferenceAPIKey string `json:"cheaperinference_api_key"`
 	UberLLMAPIKey          string `json:"uberllm_api_key"`
 	RuncrateAPIKey         string `json:"runcrate_api_key"`
+	MorseAPIKey            string `json:"morse_api_key"`
 	WorldRouterAPIKey      string `json:"worldrouter_api_key"`
 }
 
@@ -143,6 +144,7 @@ var settingsFields = []settingsField{
 	{"CHEAPER_INFERENCE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.CheaperInferenceAPIKey }},
 	{"UBERLLM_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.UberLLMAPIKey }},
 	{"RUNCRATE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.RuncrateAPIKey }},
+	{"MORSE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.MorseAPIKey }},
 	{"WORLDROUTER_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.WorldRouterAPIKey }},
 	{"GRPC_INFERENCE_ADDR", false, func(s *SettingsResponse) string { return s.Inference.GRPCAddr }},
 }
@@ -187,6 +189,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 			CheaperInferenceAPIKey: os.Getenv("CHEAPER_INFERENCE_API_KEY"),
 			UberLLMAPIKey:          os.Getenv("UBERLLM_API_KEY"),
 			RuncrateAPIKey:         os.Getenv("RUNCRATE_API_KEY"),
+			MorseAPIKey:            os.Getenv("MORSE_API_KEY"),
 			WorldRouterAPIKey:      os.Getenv("WORLDROUTER_API_KEY"),
 		},
 		LLM: LLMSettings{
@@ -218,6 +221,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 	resp.ModelProviders.CheaperInferenceAPIKey = maskSecret(resp.ModelProviders.CheaperInferenceAPIKey)
 	resp.ModelProviders.UberLLMAPIKey = maskSecret(resp.ModelProviders.UberLLMAPIKey)
 	resp.ModelProviders.RuncrateAPIKey = maskSecret(resp.ModelProviders.RuncrateAPIKey)
+	resp.ModelProviders.MorseAPIKey = maskSecret(resp.ModelProviders.MorseAPIKey)
 	resp.ModelProviders.WorldRouterAPIKey = maskSecret(resp.ModelProviders.WorldRouterAPIKey)
 	resp.LLM.APIKey = maskSecret(resp.LLM.APIKey)
 	writeJSON(w, http.StatusOK, resp)

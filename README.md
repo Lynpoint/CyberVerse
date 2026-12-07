@@ -210,6 +210,16 @@ The built-in `runcrate` LLM provider uses `https://api.runcrate.ai/v1` and
 `deepseek-ai/DeepSeek-V4.1-Flash`. Select `runcrate` as the character's LLM
 component; existing defaults remain unchanged.
 
+Or Morse's private OpenAI-compatible LLM models, including uncensored open-weight ones:
+
+```env
+MORSE_API_KEY=your_morse_api_key
+```
+
+The built-in `morse` LLM provider uses `https://inference.trymorse.ai/v1` and
+`z-ai/glm-5.3-flash-uncensored`. Select `morse` as the LLM
+component; existing defaults remain unchanged.
+
 Or WorldRouter's OpenAI-compatible LLM models:
 
 ```env

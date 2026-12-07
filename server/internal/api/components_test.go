@@ -51,7 +51,6 @@ qwen:
 	}
 }
 
-
 func TestDisplayComponentNameCosyVoiceLocal(t *testing.T) {
 	if got := displayComponentName("cosyvoice_local"); got != "CosyVoice (local)" {
 		t.Fatalf("displayComponentName(cosyvoice_local) = %q, want CosyVoice (local)", got)
@@ -85,6 +84,12 @@ func TestDisplayComponentNameUberLLM(t *testing.T) {
 func TestDisplayComponentNameRuncrate(t *testing.T) {
 	if got := displayComponentName("runcrate"); got != "Runcrate" {
 		t.Fatalf("expected Runcrate, got %q", got)
+	}
+}
+
+func TestDisplayComponentNameMorse(t *testing.T) {
+	if got := displayComponentName("morse"); got != "Morse" {
+		t.Fatalf("expected Morse, got %q", got)
 	}
 }
 
