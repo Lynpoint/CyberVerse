@@ -240,6 +240,8 @@ func displayComponentName(id string) string {
 		return "Morse"
 	case "atlara":
 		return "Atlara"
+	case "requesty":
+		return "Requesty"
 	case "whisper":
 		return "Whisper"
 	case "funasr":

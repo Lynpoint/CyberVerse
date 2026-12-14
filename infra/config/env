@@ -49,6 +49,9 @@ MORSE_API_KEY=your_morse_api_key
 # Atlara local-first OpenAI-compatible API (open models, Claude, GPT, Gemini).
 ATLARA_API_KEY=your_atlara_api_key
 
+# Requesty OpenAI-compatible LLM models.
+REQUESTY_API_KEY=your_requesty_api_key
+
 # Digital human providers
 
 # Baidu Xiling live avatar and offline video synthesis.

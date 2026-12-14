@@ -73,6 +73,10 @@ def test_load_config_basic():
     assert atlara["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert atlara["base_url"] == "https://api.atlara.ai/v1"
     assert atlara["model"] == "DeepSeek-V4.1-Flash"
+    requesty = config["inference"]["llm"]["requesty"]
+    assert requesty["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert requesty["base_url"] == "https://router.requesty.ai/v1"
+    assert requesty["model"] == "openai/gpt-5.4-mini"
     assert "ws_url" not in config["inference"]["tts"]["qwen"]
     assert "ws_url" not in config["inference"]["asr"]["qwen"]
 

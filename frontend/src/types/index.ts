@@ -183,6 +183,7 @@ export interface ModelProviderSettings {
   runcrate_api_key: string
   morse_api_key: string
   atlara_api_key: string
+  requesty_api_key: string
 }
 
 export interface InferenceSettings {
