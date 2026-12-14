@@ -93,3 +93,9 @@ func TestDisplayComponentNameMorse(t *testing.T) {
 		t.Fatalf("expected Morse, got %q", got)
 	}
 }
+
+func TestDisplayComponentNameAtlara(t *testing.T) {
+	if got := displayComponentName("atlara"); got != "Atlara" {
+		t.Fatalf("expected Atlara, got %q", got)
+	}
+}

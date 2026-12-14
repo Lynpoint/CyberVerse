@@ -219,6 +219,16 @@ MORSE_API_KEY=your_morse_api_key
 `z-ai/glm-5.3-flash-uncensored`。在 LLM 组件中选择 `morse` 即可，
 现有默认配置保持不变。
 
+或者使用 Atlara：本地优先的 OpenAI 兼容 API，一个密钥即可使用开源模型
+（DeepSeek、GLM、Qwen）及 Claude、GPT、Gemini（密钥在 https://cloud.atlara.ai 获取）：
+
+```env
+ATLARA_API_KEY=your_atlara_api_key
+```
+
+内置的 `atlara` LLM provider 使用 `https://api.atlara.ai/v1` 和
+`DeepSeek-V4.1-Flash`。在 LLM 组件中选择 `atlara` 即可，现有默认配置保持不变。
+
 豆包语音：按照 [火山引擎快速入门](https://www.volcengine.com/docs/6561/2119699?lang=zh) 获取 **App ID** / **API Key**，并填入 `DOUBAO_APP_ID` / `DOUBAO_ACCESS_TOKEN`。
 
 服务启动后，你也可以在 Web UI 的 **`/settings`** 页面修改 API Key 和服务端点，而不必只依赖编辑 `config/env`。

@@ -48,6 +48,7 @@ type ModelProviderSettings struct {
 	UberLLMAPIKey          string `json:"uberllm_api_key"`
 	RuncrateAPIKey         string `json:"runcrate_api_key"`
 	MorseAPIKey            string `json:"morse_api_key"`
+	AtlaraAPIKey           string `json:"atlara_api_key"`
 }
 
 type LLMSettings struct {
@@ -144,6 +145,7 @@ var settingsFields = []settingsField{
 	{"UBERLLM_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.UberLLMAPIKey }},
 	{"RUNCRATE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.RuncrateAPIKey }},
 	{"MORSE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.MorseAPIKey }},
+	{"ATLARA_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.AtlaraAPIKey }},
 	{"GRPC_INFERENCE_ADDR", false, func(s *SettingsResponse) string { return s.Inference.GRPCAddr }},
 }
 
@@ -188,6 +190,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 			UberLLMAPIKey:          os.Getenv("UBERLLM_API_KEY"),
 			RuncrateAPIKey:         os.Getenv("RUNCRATE_API_KEY"),
 			MorseAPIKey:            os.Getenv("MORSE_API_KEY"),
+			AtlaraAPIKey:           os.Getenv("ATLARA_API_KEY"),
 		},
 		LLM: LLMSettings{
 			APIKey:      os.Getenv("OPENAI_API_KEY"),
@@ -219,6 +222,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 	resp.ModelProviders.UberLLMAPIKey = maskSecret(resp.ModelProviders.UberLLMAPIKey)
 	resp.ModelProviders.RuncrateAPIKey = maskSecret(resp.ModelProviders.RuncrateAPIKey)
 	resp.ModelProviders.MorseAPIKey = maskSecret(resp.ModelProviders.MorseAPIKey)
+	resp.ModelProviders.AtlaraAPIKey = maskSecret(resp.ModelProviders.AtlaraAPIKey)
 	resp.LLM.APIKey = maskSecret(resp.LLM.APIKey)
 	writeJSON(w, http.StatusOK, resp)
 }
