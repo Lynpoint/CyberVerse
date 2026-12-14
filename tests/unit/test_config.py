@@ -65,6 +65,14 @@ def test_load_config_basic():
     assert runcrate["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert runcrate["base_url"] == "https://api.runcrate.ai/v1"
     assert runcrate["model"] == "deepseek-ai/DeepSeek-V4.1-Flash"
+    morse = config["inference"]["llm"]["morse"]
+    assert morse["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert morse["base_url"] == "https://inference.trymorse.ai/v1"
+    assert morse["model"] == "z-ai/glm-5.3-flash-uncensored"
+    atlara = config["inference"]["llm"]["atlara"]
+    assert atlara["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert atlara["base_url"] == "https://api.atlara.ai/v1"
+    assert atlara["model"] == "DeepSeek-V4.1-Flash"
     requesty = config["inference"]["llm"]["requesty"]
     assert requesty["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert requesty["base_url"] == "https://router.requesty.ai/v1"

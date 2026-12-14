@@ -209,6 +209,26 @@ RUNCRATE_API_KEY=your_runcrate_api_key
 `deepseek-ai/DeepSeek-V4.1-Flash`。在角色的 LLM 组件中选择 `runcrate` 即可，
 现有默认配置保持不变。
 
+或者使用 Morse 注重隐私的 OpenAI 兼容 LLM（含无审查开源权重模型）：
+
+```env
+MORSE_API_KEY=your_morse_api_key
+```
+
+内置的 `morse` LLM provider 使用 `https://inference.trymorse.ai/v1` 和
+`z-ai/glm-5.3-flash-uncensored`。在 LLM 组件中选择 `morse` 即可，
+现有默认配置保持不变。
+
+或者使用 Atlara：本地优先的 OpenAI 兼容 API，一个密钥即可使用开源模型
+（DeepSeek、GLM、Qwen）及 Claude、GPT、Gemini（密钥在 https://cloud.atlara.ai 获取）：
+
+```env
+ATLARA_API_KEY=your_atlara_api_key
+```
+
+内置的 `atlara` LLM provider 使用 `https://api.atlara.ai/v1` 和
+`DeepSeek-V4.1-Flash`。在 LLM 组件中选择 `atlara` 即可，现有默认配置保持不变。
+
 或者使用 Requesty 的 OpenAI 兼容 LLM：
 
 ```env

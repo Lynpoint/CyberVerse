@@ -1,0 +1,6 @@
+morse:
+    plugin_class: "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    api_key: "${MORSE_API_KEY}"
+    base_url: "https://inference.trymorse.ai/v1"
+    model: "z-ai/glm-5.3-flash-uncensored"
+    temperature: 0.7

@@ -210,6 +210,27 @@ The built-in `runcrate` LLM provider uses `https://api.runcrate.ai/v1` and
 `deepseek-ai/DeepSeek-V4.1-Flash`. Select `runcrate` as the character's LLM
 component; existing defaults remain unchanged.
 
+Or Morse's private OpenAI-compatible LLM models, including uncensored open-weight ones:
+
+```env
+MORSE_API_KEY=your_morse_api_key
+```
+
+The built-in `morse` LLM provider uses `https://inference.trymorse.ai/v1` and
+`z-ai/glm-5.3-flash-uncensored`. Select `morse` as the LLM
+component; existing defaults remain unchanged.
+
+Or Atlara, a local-first, OpenAI-compatible API with one key for open models
+(DeepSeek, GLM, Qwen) and Claude, GPT and Gemini (keys at https://cloud.atlara.ai):
+
+```env
+ATLARA_API_KEY=your_atlara_api_key
+```
+
+The built-in `atlara` LLM provider uses `https://api.atlara.ai/v1` and
+`DeepSeek-V4.1-Flash`. Select `atlara` as the LLM component; existing defaults
+remain unchanged.
+
 Or Requesty's OpenAI-compatible LLM models:
 
 ```env
