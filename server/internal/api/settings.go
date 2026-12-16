@@ -50,6 +50,7 @@ type ModelProviderSettings struct {
 	MorseAPIKey            string `json:"morse_api_key"`
 	AtlaraAPIKey           string `json:"atlara_api_key"`
 	RequestyAPIKey         string `json:"requesty_api_key"`
+	BF16APIKey             string `json:"bf16_api_key"`
 }
 
 type LLMSettings struct {
@@ -148,6 +149,7 @@ var settingsFields = []settingsField{
 	{"MORSE_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.MorseAPIKey }},
 	{"ATLARA_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.AtlaraAPIKey }},
 	{"REQUESTY_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.RequestyAPIKey }},
+	{"BF16_API_KEY", true, func(s *SettingsResponse) string { return s.ModelProviders.BF16APIKey }},
 	{"GRPC_INFERENCE_ADDR", false, func(s *SettingsResponse) string { return s.Inference.GRPCAddr }},
 }
 
@@ -194,6 +196,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 			MorseAPIKey:            os.Getenv("MORSE_API_KEY"),
 			AtlaraAPIKey:           os.Getenv("ATLARA_API_KEY"),
 			RequestyAPIKey:         os.Getenv("REQUESTY_API_KEY"),
+			BF16APIKey:             os.Getenv("BF16_API_KEY"),
 		},
 		LLM: LLMSettings{
 			APIKey:      os.Getenv("OPENAI_API_KEY"),
@@ -227,6 +230,7 @@ func (r *Router) handleGetSettings(w http.ResponseWriter, req *http.Request) {
 	resp.ModelProviders.MorseAPIKey = maskSecret(resp.ModelProviders.MorseAPIKey)
 	resp.ModelProviders.AtlaraAPIKey = maskSecret(resp.ModelProviders.AtlaraAPIKey)
 	resp.ModelProviders.RequestyAPIKey = maskSecret(resp.ModelProviders.RequestyAPIKey)
+	resp.ModelProviders.BF16APIKey = maskSecret(resp.ModelProviders.BF16APIKey)
 	resp.LLM.APIKey = maskSecret(resp.LLM.APIKey)
 	writeJSON(w, http.StatusOK, resp)
 }
