@@ -105,3 +105,9 @@ func TestDisplayComponentNameRequesty(t *testing.T) {
 		t.Fatalf("expected Requesty, got %q", got)
 	}
 }
+
+func TestDisplayComponentNameOpper(t *testing.T) {
+	if got := displayComponentName("opper"); got != "Opper" {
+		t.Fatalf("expected Opper, got %q", got)
+	}
+}

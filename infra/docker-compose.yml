@@ -59,6 +59,7 @@ services:
       - MORSE_API_KEY=${MORSE_API_KEY:-}
       - ATLARA_API_KEY=${ATLARA_API_KEY:-}
       - REQUESTY_API_KEY=${REQUESTY_API_KEY:-}
+      - OPPER_API_KEY=${OPPER_API_KEY:-}
       - CYBERVERSE_DATA_DIR=/app/data
     volumes:
       - ../checkpoints:/app/checkpoints
