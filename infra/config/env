@@ -52,6 +52,9 @@ ATLARA_API_KEY=your_atlara_api_key
 # Requesty OpenAI-compatible LLM models.
 REQUESTY_API_KEY=your_requesty_api_key
 
+# Opper European AI gateway with OpenAI-compatible LLM models.
+OPPER_API_KEY=your_opper_api_key
+
 # Digital human providers
 
 # Baidu Xiling live avatar and offline video synthesis.

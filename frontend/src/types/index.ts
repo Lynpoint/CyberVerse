@@ -184,6 +184,7 @@ export interface ModelProviderSettings {
   morse_api_key: string
   atlara_api_key: string
   requesty_api_key: string
+  opper_api_key: string
 }
 
 export interface InferenceSettings {
