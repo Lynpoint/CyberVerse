@@ -55,6 +55,9 @@ REQUESTY_API_KEY=your_requesty_api_key
 # Opper European AI gateway with OpenAI-compatible LLM models.
 OPPER_API_KEY=your_opper_api_key
 
+# bf16.ai OpenAI-compatible LLM models.
+# BF16_API_KEY=your_bf16_api_key
+
 # Digital human providers
 
 # Baidu Xiling live avatar and offline video synthesis.

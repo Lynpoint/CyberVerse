@@ -185,6 +185,7 @@ export interface ModelProviderSettings {
   atlara_api_key: string
   requesty_api_key: string
   opper_api_key: string
+  bf16_api_key: string
 }
 
 export interface InferenceSettings {

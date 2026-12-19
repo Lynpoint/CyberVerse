@@ -8,6 +8,12 @@ import pytest
 from inference.core.config import load_config
 
 
+def test_bf16_template_preserves_container_key(monkeypatch):
+    monkeypatch.setenv("BF16_API_KEY", "container-key")
+    config = load_config("infra/config/cyberverse.yaml")
+    assert config["inference"]["llm"]["bf16"]["api_key"] == "container-key"
+
+
 def test_load_config_basic():
     config = load_config("infra/config/cyberverse.yaml")
     assert config["server"]["http_port"] == 8080
@@ -81,6 +87,10 @@ def test_load_config_basic():
     assert opper["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert opper["base_url"] == "https://api.opper.ai/v3/compat"
     assert opper["model"] == "gpt-5.4-mini"
+    bf16 = config["inference"]["llm"]["bf16"]
+    assert bf16["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert bf16["base_url"] == "https://api.bf16.ai/v1"
+    assert bf16["model"] == "deepseek/deepseek-v4.1-flash-uncensored"
     assert "ws_url" not in config["inference"]["tts"]["qwen"]
     assert "ws_url" not in config["inference"]["asr"]["qwen"]
 
