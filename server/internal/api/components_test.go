@@ -106,6 +106,12 @@ func TestDisplayComponentNameRequesty(t *testing.T) {
 	}
 }
 
+func TestDisplayComponentNameOpper(t *testing.T) {
+	if got := displayComponentName("opper"); got != "Opper" {
+		t.Fatalf("expected Opper, got %q", got)
+	}
+}
+
 func TestDisplayComponentNameBF16(t *testing.T) {
 	if got := displayComponentName("bf16"); got != "bf16.ai" {
 		t.Fatalf("expected bf16.ai, got %q", got)

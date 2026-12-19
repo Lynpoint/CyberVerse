@@ -83,6 +83,10 @@ def test_load_config_basic():
     assert requesty["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert requesty["base_url"] == "https://router.requesty.ai/v1"
     assert requesty["model"] == "openai/gpt-5.4-mini"
+    opper = config["inference"]["llm"]["opper"]
+    assert opper["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
+    assert opper["base_url"] == "https://api.opper.ai/v3/compat"
+    assert opper["model"] == "gpt-5.4-mini"
     bf16 = config["inference"]["llm"]["bf16"]
     assert bf16["plugin_class"] == "inference.plugins.llm.openai_plugin.OpenAILLMPlugin"
     assert bf16["base_url"] == "https://api.bf16.ai/v1"
