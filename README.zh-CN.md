@@ -26,6 +26,10 @@
 <td width="180"><a href="https://passport.compshare.cn/register?referral_code=IBmJcGPVu1RF78dMihkQCX"><img src="https://www.compshare.cn/logo-compshare.png" alt="优云智算" width="150"></a></td>
 <td>感谢优云智算赞助 CyberVerse！优云智算是 UCloud 旗下 AI 云平台，提供 GPU 云算力租赁与模型 API 服务。<strong>其中，GPU 云算力租赁是优云智算的核心服务：面向模型、算法和应用开发者提供秒级启动、流体计费的 GPU 实例。</strong>同时，优云智算还提供国内外主流模型的一站式 API 接入，支持 Claude Code、Codex 及 API 调用。欢迎通过<a href="https://passport.compshare.cn/register?referral_code=IBmJcGPVu1RF78dMihkQCX">此邀请链接</a>注册。</td>
 </tr>
+<tr>
+<td width="180" align="center"><a href="https://www.vidu.cn/vidu-stream"><img src="docs/assets/vidu-s.svg" alt="Vidu S" width="150"></a></td>
+<td>感谢 <a href="https://www.vidu.cn/vidu-stream">Vidu S</a> 赞助 CyberVerse！Vidu S 系列模型支持实时数字人交互和视频编辑。<strong>只需一张角色图，Vidu S 就能让画中人物开口说话，口型、表情和动作随语音自然变化。</strong>在 CyberVerse 中，你可以设定角色的性格、选择音色，再通过 Vidu 的云端 API 与角色实时对话，无需本地 GPU。</td>
+</tr>
 </table>
 
 </details>

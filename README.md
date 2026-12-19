@@ -26,6 +26,10 @@
 <td width="180"><a href="https://passport.compshare.cn/register?referral_code=IBmJcGPVu1RF78dMihkQCX"><img src="https://www.compshare.cn/logo-compshare.png" alt="Compshare" width="150"></a></td>
 <td>Thanks to Compshare (优云智算) for sponsoring CyberVerse! Compshare is UCloud's AI cloud platform, offering on-demand GPU rental and model API services. <strong>Its core GPU rental service provides rapidly provisioned GPU instances with usage-based billing for model, algorithm, and application development.</strong> Compshare also provides one-stop access to domestic and international models, with support for Claude Code, Codex, and direct API use. <a href="https://passport.compshare.cn/register?referral_code=IBmJcGPVu1RF78dMihkQCX">Register through this invitation link</a>.</td>
 </tr>
+<tr>
+<td width="180" align="center"><a href="https://www.vidu.cn/vidu-stream"><img src="docs/assets/vidu-s.svg" alt="Vidu S" width="150"></a></td>
+<td>Thanks to <a href="https://www.vidu.cn/vidu-stream">Vidu S</a> for sponsoring CyberVerse! The Vidu S family of models supports real-time avatar interaction and video editing. <strong>Vidu S can turn a single image into a talking avatar whose lip movements, facial expressions, and gestures follow its speech.</strong> In CyberVerse, you can define your character’s personality, choose a voice, and talk to them in real time through Vidu’s cloud API without a local GPU.</td>
+</tr>
 </table>
 
 </details>
