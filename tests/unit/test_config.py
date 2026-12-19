@@ -8,6 +8,12 @@ import pytest
 from inference.core.config import load_config
 
 
+def test_bf16_template_preserves_container_key(monkeypatch):
+    monkeypatch.setenv("BF16_API_KEY", "container-key")
+    config = load_config("infra/config/cyberverse.yaml")
+    assert config["inference"]["llm"]["bf16"]["api_key"] == "container-key"
+
+
 def test_load_config_basic():
     config = load_config("infra/config/cyberverse.yaml")
     assert config["server"]["http_port"] == 8080

@@ -53,7 +53,7 @@ ATLARA_API_KEY=your_atlara_api_key
 REQUESTY_API_KEY=your_requesty_api_key
 
 # bf16.ai OpenAI-compatible LLM models.
-BF16_API_KEY=your_bf16_api_key
+# BF16_API_KEY=your_bf16_api_key
 
 # Digital human providers
 
